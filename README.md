@@ -1,6 +1,6 @@
 # Ex.No:5 Develop a simple calculator using android studio.
 
-## DATE : 
+## DATE : 30.11.26
 ## AIM:
 
 To develop a program to develop a simple calculator in Android Studio.
